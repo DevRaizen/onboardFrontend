@@ -5,7 +5,7 @@ export default function StepForm({ step, data, onChange, onNext, onBack, isLast,
   const submit = (e) => { e.preventDefault(); onNext() }
   return (
     <form onSubmit={submit}>
-      <h1 className="text-3xl font-semibold tracking-tight md:text-4xl">{step.title}</h1>
+      <h2 className="text-2xl font-semibold tracking-tight">{step.title}</h2>
       <p className="mt-3 text-neutral-600">{step.hint}</p>
       <div className="mt-10 grid gap-6 sm:grid-cols-2">
         {step.fields.map((f) => (
