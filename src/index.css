@@ -8,7 +8,8 @@
   --color-line: #e5e5e5;
 }
 body { @apply bg-white font-sans text-navy antialiased; }
-.field { @apply mt-2 w-full rounded-md border border-line bg-white px-3.5 py-2.5 font-normal outline-none transition hover:border-neutral-400 focus:border-accent focus:ring-3 focus:ring-accent/15; }
-.btn { @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-md bg-navy px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-neutral-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent disabled:opacity-50; }
-.link { @apply inline-flex cursor-pointer items-center gap-2 text-sm font-semibold text-neutral-600 hover:text-navy; }
-
+@layer components {
+  .field { @apply mt-2 w-full rounded-md border border-line bg-white px-3.5 py-2.5 font-normal outline-none transition hover:border-neutral-400 focus:border-accent focus:ring-3 focus:ring-accent/15; }
+  .btn { @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-md bg-navy px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-neutral-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent disabled:opacity-50; }
+  .link { @apply inline-flex cursor-pointer items-center gap-2 text-sm font-semibold text-neutral-600 hover:text-navy; }
+}
